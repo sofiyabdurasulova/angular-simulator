@@ -5,4 +5,5 @@ export enum Color {
   YELLOW = 'rgb(255, 255, 0)',
   ORANGE = 'rgb(255, 165, 0)',
   PURPLE = 'rgb(128, 0, 128)',
+  CYAN = 'rgb(0, 255, 255)',
 }
