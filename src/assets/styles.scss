@@ -1,0 +1,17 @@
+/* You can add global styles to this file, and also import other style files */
+@use './_fonts';
+@use './_normalize';
+* {
+  font-family: 'Nunito Sans';
+}
+
+.container {
+  display: block;
+  width: 1920px;
+}
+
+:root {
+  --primary-color: #000;
+  --secondary-color: #f2be22;
+  --white-color: #fff;
+}
